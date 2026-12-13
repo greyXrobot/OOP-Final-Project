@@ -1,4 +1,4 @@
-## Пример результата запуска команд 1 и 2
+## Пример результата запуска команд №1 и №2
 
 **1. Запуск эксперимента (по умолчанию `LogisticRegression`):**
 ```bash
@@ -26,7 +26,7 @@ uv run --with scikit-learn --with numpy python main.py --model rf --seed 123 --o
 }
 ```
 
-## Пример результата запуска команды 3
+## Пример результата запуска команды №3
 **3. Запуск тестов:**
 ```bash
 uv run --with scikit-learn --with numpy --with pytest python -m pytest -v
