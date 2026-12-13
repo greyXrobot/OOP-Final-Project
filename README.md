@@ -36,6 +36,16 @@ uv run --with scikit-learn --with numpy --with pytest python -m pytest -v
 
 ---
 
+## Примеры результатов запуска
+
+Подробный лог выполнения команд и сравнение метрик вынесены в отдельный файл [RESULTS.md](RESULTS.md).
+
+Сохраненные JSON-отчеты последних запусков также доступны в репозитории:
+* [artifacts/report.json](artifacts/report.json) — отчет по умолчанию (`LogisticRegression`, `seed=42`).
+* [artifacts/rf_report.json](artifacts/rf_report.json) — отчет для модели `RandomForestClassifier`.
+
+---
+
 ## Обоснование примененных паттернов
 
 | Критерий | Chain of Responsibility (`src/validation.py`) | Strategy (`src/models.py`) | Facade (`src/pipeline.py`) |
