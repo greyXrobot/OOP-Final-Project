@@ -1,0 +1,20 @@
+# Кэш и скомпилированные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Кэш тестов и линтеров
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Виртуальные окружения и кэш uv
+.venv/
+venv/
+.uv/
+
+# Системные файлы и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

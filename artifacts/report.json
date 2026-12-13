@@ -1,0 +1,13 @@
+{
+  "status": "SUCCESS",
+  "config": {
+    "dataset_name": "iris",
+    "model_name": "logreg",
+    "test_size": 0.2,
+    "random_state": 42,
+    "output_path": "artifacts/report.json"
+  },
+  "selected_model": "LogisticRegression",
+  "metric_name": "accuracy",
+  "metric_value": 0.9333
+}
